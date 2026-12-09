@@ -1,0 +1,8 @@
+# Simulation output
+*.vcd
+*.vvp
+*.log
+
+# Simulator build directories
+work/
+csrc/
