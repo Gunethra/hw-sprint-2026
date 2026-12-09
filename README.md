@@ -8,7 +8,7 @@
 
 | Module | Topic | Folder | Status |
 |--------|-------|--------|--------|
-| M01 | Verilog for Beginners | [m01/](m01/) | Not started |
+| M01 | Verilog for Beginners | [m01/](m01/) | In progress |
 | M02 | Combinational Logic | [m02/](m02/) | Not started |
 | M03 | Sequential Logic, Blocking & Resets | [m03/](m03/) | Not started |
 | M04 | ALU Spec & RTL | [m04/](m04/) | Not started |
